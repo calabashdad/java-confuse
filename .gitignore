@@ -1,0 +1,83 @@
+# Java 编译产物
+*.class
+*.jar
+*.war
+*.ear
+
+# 临时文件
+*.log
+*.tmp
+*.swp
+
+# Maven
+/target/
+
+# Gradle
+/build/
+/.gradle/
+/out/
+
+# IDEA
+.idea/
+/*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Mac 系统文件
+.DS_Store
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# 环境变量配置（如 Spring Boot 中常见的）
+.env
+*.env
+
+# 覆盖文件（如 dev/prod 配置）
+application-*.yml
+application-*.properties
+
+# 不建议加入 Git 的敏感配置
+*.key
+*.pem
+*.crt
+*.p12
+*.jks
+
+# Lombok
+.lombok/
+
+# Test output
+/test-output/
+
+# 编译器缓存
+/.idea/**/workspace.xml
+/.idea/**/tasks.xml
+/.idea/**/usage.statistics.xml
+/.idea/**/dataSources/
+/.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/dbnavigator.xml
+.idea/**/sonarlint/
+.idea/**/inspectionProfiles/
+
+# Node/npm（如果用了前端模块）
+node_modules/
+dist/
+
